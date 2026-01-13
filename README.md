@@ -60,7 +60,7 @@ A Power BI portfolio project demonstrating how structured Excel-based tracking d
 ## 📫 Connect With Me
 
 - LinkedIn: www.linkedin.com/in/mathisalini-jathusan-92260b1a4  
-- Email: your.email@example.com  
+- Email: reports@minovadigitals.com  
 
 ---
 
