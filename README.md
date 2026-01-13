@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi, I'm Mathisalini Jathusan 👋
 
-<!--
-**mathisalini/mathisalini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+I am a **Data & Reporting Analyst** with hands-on experience in building structured data systems, Excel-based reporting frameworks, and Power BI dashboards. I am currently developing portfolio projects that demonstrate real-world data analytics, reporting automation, and dashboard design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💼 What I Do
+
+- Build structured Excel reporting systems  
+- Design Power BI dashboards for operational insights  
+- Clean and transform raw data into usable formats  
+- Create documentation and reporting workflows  
+- Develop portfolio projects for real-world analytics use cases  
+
+---
+
+## 🛠️ Tools & Skills
+
+- Microsoft Excel (Advanced formulas, structured tables)
+- Power BI (DAX, Power Query, Dashboard design)
+- Data Cleaning & Transformation
+- Reporting & Visualization
+- Documentation & Process Design
+- Git & GitHub
+
+---
+
+## 📊 Featured Project
+
+### Safeguarding Case Evidence Dashboard
+
+A Power BI portfolio project demonstrating how structured Excel-based tracking data can be transformed into an interactive reporting dashboard.
+
+**Project Highlights:**
+- KPI tracking for open and high-risk cases  
+- Risk level distribution analysis  
+- Legal threshold breakdown  
+- Timeline of case concerns  
+- Interactive filters and evidence table  
+
+**Tools Used:** Excel, Power BI, DAX  
+
+📁 Repository:  
+`https://github.com/<your-github-username>/PowerBI-Safeguarding-Portfolio`
+
+*(All data in this project is fictional and created for portfolio demonstration purposes only.)*
+
+---
+
+## 🌍 Currently
+
+- Volunteering as Data & Safeguarding Administrator  
+- Building Power BI & Excel portfolio projects  
+- Open to Data Analyst & Reporting roles in the UK  
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/mathisalini-jathusan-92260b1a4  
+- Email: your.email@example.com  
+
+---
+
+⭐ Feel free to explore my repositories and reach out if you'd like to collaborate!
